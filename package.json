@@ -1,0 +1,52 @@
+{
+  "name": "bazipaipan-mcp",
+  "version": "1.0.0",
+  "description": "Deterministic Chinese Metaphysics & Astrology MCP Server — BaZi (Four Pillars), Ziwei Doushu, Qimen Dunjia, Fengshui (Bazhai & XuanKong), Yinyuan Hehun, I Ching 64 Hexagrams & 78-Card Tarot. Powered by bazipaipan.cc.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "bazipaipan-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && node -e \"import('fs').then(fs=>{const f='dist/index.js';fs.chmodSync(f,0o755);})\"",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "bazi",
+    "chinese-astrology",
+    "four-pillars",
+    "ziwei-doushu",
+    "qimen-dunjia",
+    "fengshui",
+    "iching",
+    "tarot",
+    "八字排盘",
+    "八字排盤",
+    "紫微斗数",
+    "奇门遁甲",
+    "风水"
+  ],
+  "author": "Bazipaipan (https://www.bazipaipan.cc)",
+  "homepage": "https://www.bazipaipan.cc",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/schayer339-lgtm/bazipaipan-mcp.git"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "lunar-javascript": "^1.6.13",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.3"
+  }
+}
