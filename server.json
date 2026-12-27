@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.schayer339-lgtm/bazipaipan-mcp",
+  "description": "Deterministic Chinese Metaphysics & BaZi Astrology MCP Server (Four Pillars, Ziwei Doushu, Qimen Dunjia, Fengshui, I Ching 64 Hexagrams & 78-Card Tarot) powered by bazipaipan.cc.",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/schayer339-lgtm/bazipaipan-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://www.bazipaipan.cc/bazi/",
+  "packages": [
+    {
+      "registry_type": "npm",
+      "identifier": "bazipaipan-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

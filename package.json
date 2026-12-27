@@ -10,7 +10,9 @@
   "files": [
     "dist",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "smithery.yaml",
+    "server.json"
   ],
   "scripts": {
     "build": "tsc && node -e \"import('fs').then(fs=>{const f='dist/index.js';fs.chmodSync(f,0o755);})\"",
